@@ -152,7 +152,7 @@ Mobile-oriented health data collection supporting smartphone sensors and wearabl
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AbolfazlAdhami&theme=tokyonight&utcOffset=3.5" />
 </p>
 
-
+<!-- 
 ## 📈 Contribution Activity
 
 <div align="center">
@@ -160,7 +160,7 @@ Mobile-oriented health data collection supporting smartphone sensors and wearabl
 <img src="https://github-readme-activity-graph-three-theta.vercel.app/graph?username=AbolfazlAdhami&theme=react-dark&hide_border=true" alt="Contribution Activity Graph"/>
 
 </div>
- 
+  -->
 ## 🐍 Contribution Snake
 ![snake gif](https://github.com/AbolfazlAdhami/AbolfazlAdhami/blob/output/github-contribution-grid-snake-dark.svg)
 
