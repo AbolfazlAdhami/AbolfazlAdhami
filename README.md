@@ -124,7 +124,7 @@ Mobile-oriented health data collection supporting smartphone sensors and wearabl
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=AbolfazlAdhami&show_icons=true&include_all_commits=true&theme=tokyonight" height="300" width="300" align="center" />
+<img src="https://github-stats-extended.vercel.app/api?username=AbolfazlAdhami&show_icons=true&include_all_commits=true&theme=tokyonight" height="300" align="center" />
 
 <!-- <img src="https://github-readme-stats-vert-five-48.vercel.app/api/top-langs/?username=AbolfazlAdhami&layout=compact&theme=tokyonight&hide_border=true" height="170"/> -->
 
